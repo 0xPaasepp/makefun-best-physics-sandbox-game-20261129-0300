@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEWORKS — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🧱</span>
+    <div>
+      <h1>TUMBLEWORKS</h1>
+      <p class="tagline">Build it. Break it. Build it better.</p>
+    </div>
+  </div>
+  <div class="hud">
+    <span id="hud-score">⭐ Score 0</span>
+    <span id="hud-parts">🧱 Parts 0</span>
+    <span id="hud-fps">⚡ 60 fps</span>
+  </div>
+</header>
+
+<nav id="toolbar" aria-label="Build toolbar"></nav>
+<p id="tool-hint" class="hint">Plank: Wood beam — drag to aim</p>
+
+<main class="stage">
+  <div class="canvas-wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="banner" class="banner" style="display:none"></div>
+  </div>
+  <aside class="side">
+    <h2 id="challenge-title">🛠️ Free Play — No goal. Build, break, repeat.</h2>
+    <div id="challenges"></div>
+    <div class="actions">
+      <button id="btn-car" class="action">🚗 Spawn Car</button>
+      <button id="btn-pause" class="action">⏸ Pause</button>
+      <button id="btn-reset" class="action">↺ Reset</button>
+      <button id="btn-clear" class="action">🧹 Clear</button>
+      <button id="btn-gravity" class="action">🌍 Gravity: On</button>
+      <button id="btn-mute" class="action">🔊 Sound: On</button>
+    </div>
+    <div class="help">
+      <h3>How to play</h3>
+      <ul>
+        <li><b>1–9, 0, X</b> — pick a tool (or click the toolbar)</li>
+        <li><b>Drag</b> on empty ground — place a part; drag far to aim a plank</li>
+        <li><b>Grab</b> — drag parts around, fling them</li>
+        <li><b>Right-click</b> a part — delete it</li>
+        <li><b>Rope / Spring</b> — click two parts to tie them together</li>
+        <li><b>Bomb</b> — click a bomb to blow it up</li>
+        <li><b>Scroll</b> — change plank length while aiming</li>
+        <li><b>Space</b> pause · <b>R</b> reset · <b>C</b> clear · <b>G</b> gravity · <b>M</b> mute</li>
+      </ul>
+      <h3>Challenges</h3>
+      <p>Bridge the gap, knock the tower down, or reach the star — each win is +150 points. Or ignore them all and just build something ridiculous.</p>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot">
+  TUMBLEWORKS — an original physics sandbox. Every part, sound and pixel is made by this game. No network, no tracking.
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

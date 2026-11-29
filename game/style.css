@@ -1,0 +1,172 @@
+/* TUMBLEWORKS — page chrome: toolbar, panels, buttons. The game itself
+   draws on the canvas; this file only styles the HTML around it. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #20242b;
+  color: #eef1f4;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px;
+  background: #171a1f;
+  border-bottom: 3px solid #f7c948;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo { font-size: 38px; }
+.brand h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 3px;
+  color: #f7c948;
+}
+.tagline { margin: 0; color: #9aa7b4; font-size: 13px; }
+
+.hud { display: flex; gap: 18px; font-size: 15px; font-weight: 600; }
+.hud span {
+  background: #262b33;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #3a414c;
+}
+
+#toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 18px;
+  background: #262b33;
+  border-bottom: 1px solid #3a414c;
+}
+
+.tool {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 74px;
+  padding: 8px 6px 6px;
+  background: #333a45;
+  color: #eef1f4;
+  border: 2px solid #4a525f;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.tool:hover { border-color: #f7c948; }
+.tool.active {
+  background: #f7c948;
+  color: #20242b;
+  border-color: #f7c948;
+}
+.tool-name { font-weight: 700; font-size: 14px; }
+.tool-key {
+  font-size: 11px;
+  color: #9aa7b4;
+  margin-top: 2px;
+}
+.tool.active .tool-key { color: #5a4a00; }
+
+.hint {
+  margin: 0;
+  padding: 7px 18px;
+  background: #1d2127;
+  color: #b9c4cf;
+  font-size: 13px;
+}
+
+.stage {
+  display: flex;
+  gap: 14px;
+  padding: 14px 18px;
+  align-items: flex-start;
+}
+
+.canvas-wrap { position: relative; flex: 0 0 auto; }
+canvas#game {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  max-width: calc(100vw - 360px);
+  height: auto;
+  background: #7ec3ee;
+  border-radius: 12px;
+  border: 3px solid #3a414c;
+  cursor: crosshair;
+}
+
+.banner {
+  position: absolute;
+  left: 50%;
+  top: 26px;
+  transform: translateX(-50%);
+  background: rgba(23, 26, 31, 0.92);
+  color: #f7c948;
+  font-size: 22px;
+  font-weight: 800;
+  padding: 12px 26px;
+  border-radius: 12px;
+  border: 2px solid #f7c948;
+  white-space: nowrap;
+}
+
+.side { flex: 1 1 280px; min-width: 260px; }
+.side h2 { font-size: 17px; margin: 4px 0 10px; color: #f7c948; }
+
+#challenges { display: flex; flex-direction: column; gap: 8px; }
+.challenge {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 2px 10px;
+  text-align: left;
+  padding: 10px 12px;
+  background: #2b313b;
+  color: #eef1f4;
+  border: 2px solid #3a414c;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.challenge:hover { border-color: #f7c948; }
+.challenge.active { border-color: #f7c948; background: #3a3320; }
+.ch-icon { font-size: 22px; grid-row: span 2; }
+.ch-name { font-weight: 700; font-size: 14px; }
+.ch-blurb { font-size: 12px; color: #9aa7b4; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.action {
+  padding: 9px 12px;
+  background: #333a45;
+  color: #eef1f4;
+  border: 2px solid #4a525f;
+  border-radius: 9px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+}
+.action:hover { border-color: #f7c948; }
+
+.help { margin-top: 16px; font-size: 13px; color: #b9c4cf; }
+.help h3 { color: #eef1f4; margin: 12px 0 6px; font-size: 14px; }
+.help ul { margin: 0; padding-left: 18px; }
+.help li { margin: 4px 0; }
+.help b { color: #f7c948; }
+
+.foot {
+  padding: 10px 18px 16px;
+  color: #7d8894;
+  font-size: 12px;
+  text-align: center;
+}
